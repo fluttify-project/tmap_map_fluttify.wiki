@@ -7,8 +7,10 @@
 - 地图显示
   - [显示基础地图](https://github.com/fluttify-project/tmap_map_fluttify/wiki/%E6%98%BE%E7%A4%BA%E5%9F%BA%E7%A1%80%E5%9C%B0%E5%9B%BE)
   - [切换地图类型](https://github.com/fluttify-project/tmap_map_fluttify/wiki/%E5%88%87%E6%8D%A2%E5%9C%B0%E5%9B%BE%E7%B1%BB%E5%9E%8B)
+  - [室内图 TODO](https://github.com/fluttify-project/tmap_map_fluttify/wiki/%E5%AE%A4%E5%86%85%E5%9B%BE)
 - 地图视野控制
 - 地图控件
+  - [基础控件设置]()
 - 覆盖物
 - 定位
 - 地理信息检索
