@@ -1,5 +1,5 @@
 ## 腾讯地图 
-- Home
+- [Home](https://github.com/fluttify-project/tmap_map_fluttify/wiki)
 ## 开发指南
 - 接入指南
 - 地图显示
