@@ -6,6 +6,7 @@
   - [开发注意事项](https://github.com/fluttify-project/tmap_map_fluttify/wiki/%E5%BC%80%E5%8F%91%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9)
 - 地图显示
   - [显示基础地图](https://github.com/fluttify-project/tmap_map_fluttify/wiki/%E6%98%BE%E7%A4%BA%E5%9F%BA%E7%A1%80%E5%9C%B0%E5%9B%BE)
+  - [切换地图类型](https://github.com/fluttify-project/tmap_map_fluttify/wiki/%E5%88%87%E6%8D%A2%E5%9C%B0%E5%9B%BE%E7%B1%BB%E5%9E%8B)
 - 地图视野控制
 - 地图控件
 - 覆盖物
