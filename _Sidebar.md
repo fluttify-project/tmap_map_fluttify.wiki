@@ -3,6 +3,7 @@
 ## 开发指南
 - 接入指南
   - [获取key](https://github.com/fluttify-project/tmap_map_fluttify/wiki/%E8%8E%B7%E5%8F%96Key)
+  - [开发注意事项](https://github.com/fluttify-project/tmap_map_fluttify/wiki/%E5%BC%80%E5%8F%91%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9)
 - 地图显示
   - 显示基础地图
 - 地图视野控制
