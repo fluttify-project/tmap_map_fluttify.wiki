@@ -15,9 +15,9 @@
 - 覆盖物
   - [绘制点标记](https://github.com/fluttify-project/tmap_map_fluttify/wiki/%E7%BB%98%E5%88%B6%E7%82%B9%E6%A0%87%E8%AE%B0)
   - [绘制线](https://github.com/fluttify-project/tmap_map_fluttify/wiki/%E7%BB%98%E5%88%B6%E7%BA%BF)
-  - [绘制面和形状 TODO]()
+  - [绘制面和形状](https://github.com/fluttify-project/tmap_map_fluttify/wiki/%E7%BB%98%E5%88%B6%E9%9D%A2%E5%92%8C%E5%BD%A2%E7%8A%B6)
 - 定位
-  - [显示定位 TODO]()
+  - [显示定位](https://github.com/fluttify-project/tmap_map_fluttify/wiki/%E6%98%BE%E7%A4%BA%E5%AE%9A%E4%BD%8D)
 - 地理信息检索
 - 地图事件
 - 地图组件
