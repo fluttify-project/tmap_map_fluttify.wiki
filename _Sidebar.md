@@ -11,7 +11,9 @@
 - 地图视野控制
 - 地图控件
   - [基础控件设置](https://github.com/fluttify-project/tmap_map_fluttify/wiki/%E5%9F%BA%E7%A1%80%E6%8E%A7%E4%BB%B6%E8%AE%BE%E7%BD%AE)
+  - [控件位置调整 TODO]()
 - 覆盖物
+  - [绘制点标记](https://github.com/fluttify-project/tmap_map_fluttify/wiki/%E7%BB%98%E5%88%B6%E7%82%B9%E6%A0%87%E8%AE%B0)
 - 定位
 - 地理信息检索
 - 地图事件
