@@ -14,7 +14,10 @@
   - [控件位置调整 TODO]()
 - 覆盖物
   - [绘制点标记](https://github.com/fluttify-project/tmap_map_fluttify/wiki/%E7%BB%98%E5%88%B6%E7%82%B9%E6%A0%87%E8%AE%B0)
+  - [绘制线](https://github.com/fluttify-project/tmap_map_fluttify/wiki/%E7%BB%98%E5%88%B6%E7%BA%BF)
+  - [绘制面和形状 TODO]()
 - 定位
+  - [显示定位 TODO]()
 - 地理信息检索
 - 地图事件
 - 地图组件
