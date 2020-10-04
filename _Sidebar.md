@@ -10,7 +10,7 @@
   - [室内图 TODO](https://github.com/fluttify-project/tmap_map_fluttify/wiki/%E5%AE%A4%E5%86%85%E5%9B%BE)
 - 地图视野控制
 - 地图控件
-  - [基础控件设置]()
+  - [基础控件设置](https://github.com/fluttify-project/tmap_map_fluttify/wiki/%E5%9F%BA%E7%A1%80%E6%8E%A7%E4%BB%B6%E8%AE%BE%E7%BD%AE)
 - 覆盖物
 - 定位
 - 地理信息检索
