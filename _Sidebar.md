@@ -2,6 +2,7 @@
 - [Home](https://github.com/fluttify-project/tmap_map_fluttify/wiki)
 ## 开发指南
 - 接入指南
+  - [获取key](https://github.com/fluttify-project/tmap_map_fluttify/wiki/%E8%8E%B7%E5%8F%96Key)
 - 地图显示
   - 显示基础地图
 - 地图视野控制
